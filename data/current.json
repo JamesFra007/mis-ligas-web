@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-28T17:29:34.879663+00:00",
+  "captured_at": "2026-11-28T18:26:20.934877+00:00",
   "sources": [
     {
       "league": "spain",
@@ -9,8 +9,8 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 248,
-        "confirmed_upcoming": 30,
+        "scheduled": 247,
+        "confirmed_upcoming": 29,
         "warnings": []
       }
     },
@@ -35,8 +35,8 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 113,
-        "confirmed_upcoming": 22,
+        "scheduled": 112,
+        "confirmed_upcoming": 21,
         "warnings": [],
         "source": "MLSZ",
         "matches": 198,
@@ -3384,11 +3384,11 @@
       "round": 15,
       "scope": "all",
       "phase": "NB I",
-      "status": "scheduled",
-      "ht_home": null,
-      "ht_away": null,
-      "ft_home": null,
-      "ft_away": null,
+      "status": "finished",
+      "ht_home": 2,
+      "ht_away": 1,
+      "ft_home": 2,
+      "ft_away": 3,
       "corners": null,
       "yellow": null,
       "red": null,
@@ -27692,11 +27692,11 @@
       "round": 16,
       "scope": "all",
       "phase": "Ekstraklasa",
-      "status": "live",
-      "ht_home": null,
-      "ht_away": null,
-      "ft_home": null,
-      "ft_away": null,
+      "status": "finished",
+      "ht_home": 0,
+      "ht_away": 1,
+      "ft_home": 0,
+      "ft_away": 3,
       "corners": null,
       "yellow": null,
       "red": null,
@@ -27708,7 +27708,8 @@
       "administrative_reason": null,
       "source": "Ekstraklasa · sitio oficial",
       "source_url": "https://ekstraklasa.org/mecz/ac91b426-ed97-4e76-a409-17189e3528b2/slask-wroclaw-gks-katowice/przeglad/",
-      "source_order": 139
+      "source_order": 139,
+      "ht_source": "Marcador de descanso publicado o registro completo de goles por periodo del centro oficial."
     },
     {
       "id": "poland:ek:af2cc918-8ac3-437f-b910-e3c98bee90ff",
@@ -38192,7 +38193,7 @@
       "round": 14,
       "scope": "first",
       "phase": "LaLiga",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
