@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-28T20:31:58.160345+00:00",
+  "captured_at": "2026-11-28T21:29:39.105036+00:00",
   "sources": [
     {
       "league": "spain",
@@ -27728,11 +27728,11 @@
       "round": 16,
       "scope": "all",
       "phase": "Ekstraklasa",
-      "status": "live",
-      "ht_home": null,
-      "ht_away": null,
-      "ft_home": null,
-      "ft_away": null,
+      "status": "finished",
+      "ht_home": 0,
+      "ht_away": 0,
+      "ft_home": 1,
+      "ft_away": 1,
       "corners": null,
       "yellow": null,
       "red": null,
@@ -27744,7 +27744,8 @@
       "administrative_reason": null,
       "source": "Ekstraklasa · sitio oficial",
       "source_url": "https://ekstraklasa.org/mecz/af2cc918-8ac3-437f-b910-e3c98bee90ff/wisla-krakow-motor-lublin/przeglad/",
-      "source_order": 140
+      "source_order": 140,
+      "ht_source": "Marcador de descanso publicado o registro completo de goles por periodo del centro oficial."
     },
     {
       "id": "poland:ek:d62017ec-3d57-41fa-be8a-0ff7f3d8b0ed",
