@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-28T19:37:40.952954+00:00",
+  "captured_at": "2026-11-28T20:31:58.160345+00:00",
   "sources": [
     {
       "league": "spain",
@@ -9,8 +9,8 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 247,
-        "confirmed_upcoming": 29,
+        "scheduled": 246,
+        "confirmed_upcoming": 28,
         "warnings": []
       }
     },
@@ -35,7 +35,7 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 112,
+        "scheduled": 111,
         "confirmed_upcoming": 21,
         "warnings": [],
         "source": "MLSZ",
@@ -70,8 +70,8 @@
         "source": "Football-Data I1, ESPN y jornadas verificadas de BetExplorer",
         "rounds_source": "verified-season-snapshot",
         "matches": 380,
-        "scheduled": 257,
-        "confirmed_upcoming": 67,
+        "scheduled": 256,
+        "confirmed_upcoming": 66,
         "missing_ht": 0,
         "warnings": []
       }
@@ -3422,11 +3422,11 @@
       "round": 15,
       "scope": "all",
       "phase": "NB I",
-      "status": "scheduled",
-      "ht_home": null,
-      "ht_away": null,
-      "ft_home": null,
-      "ft_away": null,
+      "status": "finished",
+      "ht_home": 0,
+      "ht_away": 1,
+      "ft_home": 3,
+      "ft_away": 2,
       "corners": null,
       "yellow": null,
       "red": null,
@@ -3442,8 +3442,8 @@
     },
     {
       "id": "hungary:fixture:67:33586:15:328180:328188",
-      "provider_id": "fixture:67:33586:15:328180:328188",
-      "mlsz_id": null,
+      "provider_id": "mlsz:2186466",
+      "mlsz_id": "2186466",
       "fixture_key": "mlsz:67:33586:15:328180:328188",
       "home_club_id": "328180",
       "away_club_id": "328188",
@@ -3475,13 +3475,13 @@
       "administrative": false,
       "administrative_reason": null,
       "source": "MLSZ · NB I",
-      "source_url": "https://adatbank.mlsz.hu/league/67/0/33586/15.html",
+      "source_url": "https://adatbank.mlsz.hu/match/67/0/33586/15/2186466.html",
       "source_order": 89
     },
     {
       "id": "hungary:fixture:67:33586:15:328186:328184",
-      "provider_id": "fixture:67:33586:15:328186:328184",
-      "mlsz_id": null,
+      "provider_id": "mlsz:2186464",
+      "mlsz_id": "2186464",
       "fixture_key": "mlsz:67:33586:15:328186:328184",
       "home_club_id": "328186",
       "away_club_id": "328184",
@@ -3513,7 +3513,7 @@
       "administrative": false,
       "administrative_reason": null,
       "source": "MLSZ · NB I",
-      "source_url": "https://adatbank.mlsz.hu/league/67/0/33586/15.html",
+      "source_url": "https://adatbank.mlsz.hu/match/67/0/33586/15/2186464.html",
       "source_order": 90
     },
     {
@@ -12447,7 +12447,7 @@
       "round": 13,
       "scope": "first",
       "phase": "Serie A",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
@@ -38228,7 +38228,7 @@
       "round": 14,
       "scope": "first",
       "phase": "LaLiga",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
