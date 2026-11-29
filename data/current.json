@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-29T22:30:14.924015+00:00",
+  "captured_at": "2026-11-29T23:29:00.862749+00:00",
   "sources": [
     {
       "league": "spain",
@@ -87,8 +87,8 @@
         "source": "ESPN · Primera División de Paraguay",
         "matches": 264,
         "rounds_verified": 264,
-        "scheduled": 8,
-        "confirmed_upcoming": 2,
+        "scheduled": 6,
+        "confirmed_upcoming": 0,
         "missing_ht": 0,
         "corners_missing": 0,
         "warnings": []
@@ -27836,11 +27836,11 @@
       "round": 16,
       "scope": "all",
       "phase": "Ekstraklasa",
-      "status": "live",
-      "ht_home": null,
-      "ht_away": null,
-      "ft_home": null,
-      "ft_away": null,
+      "status": "finished",
+      "ht_home": 1,
+      "ht_away": 1,
+      "ft_home": 2,
+      "ft_away": 1,
       "corners": null,
       "yellow": null,
       "red": null,
@@ -27852,7 +27852,8 @@
       "administrative_reason": null,
       "source": "Ekstraklasa · sitio oficial",
       "source_url": "https://ekstraklasa.org/mecz/3430d024-5d97-4f8e-ba7e-2fb0f5993ba2/jagiellonia-bialystok-radomiak-radom/przeglad/",
-      "source_order": 143
+      "source_order": 143,
+      "ht_source": "Marcador de descanso publicado o registro completo de goles por periodo del centro oficial."
     },
     {
       "id": "poland:ek:0415788c-fbbf-498c-91f0-6b8ffe0b62a2",
@@ -72749,7 +72750,7 @@
       "round": 21,
       "scope": "Clausura",
       "phase": "Fase regular",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
@@ -72790,7 +72791,7 @@
       "round": 21,
       "scope": "Clausura",
       "phase": "Fase regular",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
