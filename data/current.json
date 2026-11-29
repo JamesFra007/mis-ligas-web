@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-29T17:28:54.338902+00:00",
+  "captured_at": "2026-11-29T18:27:54.399644+00:00",
   "sources": [
     {
       "league": "spain",
@@ -9,8 +9,8 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 244,
-        "confirmed_upcoming": 26,
+        "scheduled": 243,
+        "confirmed_upcoming": 25,
         "warnings": []
       }
     },
@@ -35,7 +35,7 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 110,
+        "scheduled": 109,
         "confirmed_upcoming": 19,
         "warnings": [],
         "source": "MLSZ",
@@ -3498,11 +3498,11 @@
       "round": 15,
       "scope": "all",
       "phase": "NB I",
-      "status": "scheduled",
-      "ht_home": null,
-      "ht_away": null,
-      "ft_home": null,
-      "ft_away": null,
+      "status": "finished",
+      "ht_home": 2,
+      "ht_away": 1,
+      "ft_home": 3,
+      "ft_away": 3,
       "corners": null,
       "yellow": null,
       "red": null,
@@ -27800,11 +27800,11 @@
       "round": 16,
       "scope": "all",
       "phase": "Ekstraklasa",
-      "status": "live",
-      "ht_home": null,
-      "ht_away": null,
-      "ft_home": null,
-      "ft_away": null,
+      "status": "finished",
+      "ht_home": 2,
+      "ht_away": 0,
+      "ft_home": 2,
+      "ft_away": 0,
       "corners": null,
       "yellow": null,
       "red": null,
@@ -27816,7 +27816,8 @@
       "administrative_reason": null,
       "source": "Ekstraklasa · sitio oficial",
       "source_url": "https://ekstraklasa.org/mecz/1e014a8d-cd1b-4830-86ab-15ea50d4f963/legia-warszawa-wieczysta-krakow/przeglad/",
-      "source_order": 142
+      "source_order": 142,
+      "ht_source": "Marcador de descanso publicado o registro completo de goles por periodo del centro oficial."
     },
     {
       "id": "poland:ek:3430d024-5d97-4f8e-ba7e-2fb0f5993ba2",
@@ -38335,7 +38336,7 @@
       "round": 14,
       "scope": "first",
       "phase": "LaLiga",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
