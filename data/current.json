@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-29T00:25:22.429299+00:00",
+  "captured_at": "2026-11-29T01:57:57.316616+00:00",
   "sources": [
     {
       "league": "spain",
@@ -22,8 +22,8 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 6,
-        "confirmed_upcoming": 6,
+        "scheduled": 5,
+        "confirmed_upcoming": 5,
         "warnings": []
       }
     },
@@ -60580,7 +60580,7 @@
       "round": null,
       "scope": "Temporada",
       "phase": "Liga BetPlay",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
@@ -72874,14 +72874,14 @@
       "round": 21,
       "scope": "Clausura",
       "phase": "Fase regular",
-      "status": "live",
-      "ht_home": null,
-      "ht_away": null,
-      "ft_home": null,
-      "ft_away": null,
-      "corners": null,
-      "corners_home": null,
-      "corners_away": null,
+      "status": "finished",
+      "ht_home": 0,
+      "ht_away": 0,
+      "ft_home": 1,
+      "ft_away": 2,
+      "corners": 12,
+      "corners_home": 9,
+      "corners_away": 3,
       "yellow": null,
       "red": null,
       "yellow_home": null,
@@ -72896,7 +72896,11 @@
       "round_source_url": "https://www.betexplorer.com/football/paraguay/copa-de-primera/fixtures/?stage=Aw9eYWFF",
       "archive_url": "https://www.betexplorer.com/football/paraguay/copa-de-primera/sportivo-trinidense-recoleta/SneHRv1U/",
       "archive_id": "SneHRv1U",
-      "source_order": 256
+      "source_order": 256,
+      "corners_source": "ESPN · estadísticas del partido",
+      "corners_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/par.1/summary?event=401888558",
+      "ht_source": "ESPN · registro poblado y completo de goles por periodo, contrastado con FT",
+      "ht_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/par.1/summary?event=401888558"
     },
     {
       "id": "paraguay:espn:401888643",
