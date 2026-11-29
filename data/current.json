@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-29T19:39:17.409765+00:00",
+  "captured_at": "2026-11-29T20:32:58.155507+00:00",
   "sources": [
     {
       "league": "spain",
@@ -9,8 +9,8 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 243,
-        "confirmed_upcoming": 25,
+        "scheduled": 242,
+        "confirmed_upcoming": 24,
         "warnings": []
       }
     },
@@ -70,8 +70,8 @@
         "source": "Football-Data I1, ESPN y jornadas verificadas de BetExplorer",
         "rounds_source": "verified-season-snapshot",
         "matches": 380,
-        "scheduled": 253,
-        "confirmed_upcoming": 63,
+        "scheduled": 252,
+        "confirmed_upcoming": 62,
         "missing_ht": 0,
         "warnings": []
       }
@@ -87,8 +87,8 @@
         "source": "ESPN · Primera División de Paraguay",
         "matches": 264,
         "rounds_verified": 264,
-        "scheduled": 9,
-        "confirmed_upcoming": 3,
+        "scheduled": 8,
+        "confirmed_upcoming": 2,
         "missing_ht": 0,
         "corners_missing": 0,
         "warnings": []
@@ -12607,7 +12607,7 @@
       "round": 13,
       "scope": "first",
       "phase": "Serie A",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
@@ -38371,7 +38371,7 @@
       "round": 14,
       "scope": "first",
       "phase": "LaLiga",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
@@ -72966,7 +72966,7 @@
       "round": 21,
       "scope": "Clausura",
       "phase": "Fase regular",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
