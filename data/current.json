@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-01T07:55:00.145404+00:00",
+  "captured_at": "2026-12-01T10:49:41.404409+00:00",
   "sources": [
     {
       "league": "spain",
@@ -12632,7 +12632,7 @@
     },
     {
       "id": "italy:espn:401875095",
-      "provider_id": "espn:401875095",
+      "provider_id": "fd:2627:Lecce:Atalanta",
       "espn_id": "401875095",
       "league": "italy",
       "season": "2026-27",
@@ -12663,8 +12663,8 @@
       "red_away": 0,
       "administrative": false,
       "administrative_reason": null,
-      "source": "ESPN · Serie A",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875095",
+      "source": "Football-Data · CSV I1",
+      "source_url": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
       "round_source": "BetExplorer · tabla de jornadas Serie A",
       "round_source_url": "https://www.betexplorer.com/football/italy/serie-a/fixtures/",
       "match_source_url": "https://www.betexplorer.com/football/italy/serie-a/lecce-atalanta/dWhH2cs3/",
@@ -12672,7 +12672,7 @@
     },
     {
       "id": "italy:espn:401875019",
-      "provider_id": "espn:401875019",
+      "provider_id": "fd:2627:Cagliari:Milan",
       "espn_id": "401875019",
       "league": "italy",
       "season": "2026-27",
@@ -12703,8 +12703,8 @@
       "red_away": 0,
       "administrative": false,
       "administrative_reason": null,
-      "source": "ESPN · Serie A",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875019",
+      "source": "Football-Data · CSV I1",
+      "source_url": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
       "round_source": "BetExplorer · tabla de jornadas Serie A",
       "round_source_url": "https://www.betexplorer.com/football/italy/serie-a/fixtures/",
       "match_source_url": "https://www.betexplorer.com/football/italy/serie-a/cagliari-ac-milan/vDDqlbS9/",
@@ -38393,7 +38393,7 @@
     },
     {
       "id": "spain:401882792",
-      "provider_id": "espn:401882792",
+      "provider_id": "fd:2627:Espanol:Getafe",
       "espn_id": "401882792",
       "league": "spain",
       "season": "2026-27",
@@ -38421,7 +38421,7 @@
       "red_home": 0,
       "red_away": 0,
       "administrative": false,
-      "source": "ESPN · LaLiga",
+      "source": "Football-Data · CSV SP1",
       "source_order": 139,
       "round_source": "LaLiga · calendario oficial",
       "round_source_url": "https://apim.laliga.com/public-service/api/v1/matches?subscriptionSlug=laliga-easports-2026&week=14&limit=100&contentLanguage=es"
