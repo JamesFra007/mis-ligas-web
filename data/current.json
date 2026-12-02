@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-02T03:05:29.945986+00:00",
+  "captured_at": "2026-12-02T05:23:59.665316+00:00",
   "sources": [
     {
       "league": "spain",
@@ -60683,12 +60683,12 @@
       "round": null,
       "scope": "Temporada",
       "phase": "Liga BetPlay",
-      "status": "live",
-      "ht_home": null,
-      "ht_away": null,
-      "ft_home": null,
-      "ft_away": null,
-      "corners": null,
+      "status": "finished",
+      "ht_home": 0,
+      "ht_away": 0,
+      "ft_home": 0,
+      "ft_away": 1,
+      "corners": 12,
       "yellow": null,
       "red": null,
       "yellow_home": null,
