@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-02T17:38:19.673498+00:00",
+  "captured_at": "2026-12-02T19:37:25.996451+00:00",
   "sources": [
     {
       "league": "spain",
@@ -9,8 +9,8 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 241,
-        "confirmed_upcoming": 32,
+        "scheduled": 240,
+        "confirmed_upcoming": 31,
         "warnings": []
       }
     },
@@ -1200,8 +1200,8 @@
     },
     {
       "id": "hungary:fixture:67:33586:5:328180:328182",
-      "provider_id": "fixture:67:33586:5:328180:328182",
-      "mlsz_id": null,
+      "provider_id": "mlsz:2186405",
+      "mlsz_id": "2186405",
       "fixture_key": "mlsz:67:33586:5:328180:328182",
       "home_club_id": "328180",
       "away_club_id": "328182",
@@ -1233,7 +1233,7 @@
       "administrative": false,
       "administrative_reason": null,
       "source": "MLSZ · NB I",
-      "source_url": "https://adatbank.mlsz.hu/league/67/0/33586/5.html",
+      "source_url": "https://adatbank.mlsz.hu/match/67/0/33586/5/2186405.html",
       "source_order": 30
     },
     {
@@ -38443,7 +38443,7 @@
       "round": 23,
       "scope": "second",
       "phase": "LaLiga",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
