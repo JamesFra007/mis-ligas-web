@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-01T22:21:53.339290+00:00",
+  "captured_at": "2026-12-02T00:20:51.963614+00:00",
   "sources": [
     {
       "league": "spain",
@@ -22,8 +22,8 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 4,
-        "confirmed_upcoming": 4,
+        "scheduled": 3,
+        "confirmed_upcoming": 3,
         "warnings": []
       }
     },
@@ -60650,7 +60650,7 @@
       "round": null,
       "scope": "Temporada",
       "phase": "Liga BetPlay",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
