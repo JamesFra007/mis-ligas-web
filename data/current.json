@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-03T09:58:38.554651+00:00",
+  "captured_at": "2026-12-03T12:34:01.918180+00:00",
   "sources": [
     {
       "league": "spain",
@@ -38428,7 +38428,7 @@
     },
     {
       "id": "spain:401882698",
-      "provider_id": "espn:401882698",
+      "provider_id": "fd:2627:Sociedad:Real Madrid",
       "espn_id": "401882698",
       "league": "spain",
       "season": "2026-27",
@@ -38456,14 +38456,14 @@
       "red_home": 0,
       "red_away": 0,
       "administrative": false,
-      "source": "ESPN · LaLiga",
+      "source": "Football-Data · CSV SP1",
       "source_order": 140,
       "round_source": "LaLiga · calendario oficial",
       "round_source_url": "https://apim.laliga.com/public-service/api/v1/matches?subscriptionSlug=laliga-easports-2026&week=23&limit=100&contentLanguage=es"
     },
     {
       "id": "spain:401882700",
-      "provider_id": "espn:401882700",
+      "provider_id": "fd:2627:Barcelona:Ath Madrid",
       "espn_id": "401882700",
       "league": "spain",
       "season": "2026-27",
@@ -38491,7 +38491,7 @@
       "red_home": 0,
       "red_away": 0,
       "administrative": false,
-      "source": "ESPN · LaLiga",
+      "source": "Football-Data · CSV SP1",
       "source_order": 141,
       "round_source": "LaLiga · calendario oficial",
       "round_source_url": "https://apim.laliga.com/public-service/api/v1/matches?subscriptionSlug=laliga-easports-2026&week=23&limit=100&contentLanguage=es"
