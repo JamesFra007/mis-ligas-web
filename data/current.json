@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-03T17:19:17.241264+00:00",
+  "captured_at": "2026-12-03T19:29:19.859220+00:00",
   "sources": [
     {
       "league": "spain",
@@ -35,7 +35,7 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 109,
+        "scheduled": 108,
         "confirmed_upcoming": 18,
         "warnings": [],
         "source": "MLSZ",
@@ -1218,11 +1218,11 @@
       "round": 5,
       "scope": "all",
       "phase": "NB I",
-      "status": "scheduled",
-      "ht_home": null,
-      "ht_away": null,
-      "ft_home": null,
-      "ft_away": null,
+      "status": "finished",
+      "ht_home": 1,
+      "ht_away": 0,
+      "ft_home": 1,
+      "ft_away": 0,
       "corners": null,
       "yellow": null,
       "red": null,
