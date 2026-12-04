@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-04T17:43:50.538420+00:00",
+  "captured_at": "2026-12-04T18:43:26.267929+00:00",
   "sources": [
     {
       "league": "spain",
@@ -3518,8 +3518,8 @@
     },
     {
       "id": "hungary:fixture:67:33586:16:328190:328187",
-      "provider_id": "fixture:67:33586:16:328190:328187",
-      "mlsz_id": null,
+      "provider_id": "mlsz:2186470",
+      "mlsz_id": "2186470",
       "fixture_key": "mlsz:67:33586:16:328190:328187",
       "home_club_id": "328190",
       "away_club_id": "328187",
@@ -3551,13 +3551,13 @@
       "administrative": false,
       "administrative_reason": null,
       "source": "MLSZ · NB I",
-      "source_url": "https://adatbank.mlsz.hu/league/67/0/33586/16.html",
+      "source_url": "https://adatbank.mlsz.hu/match/67/0/33586/16/2186470.html",
       "source_order": 91
     },
     {
       "id": "hungary:fixture:67:33586:16:328191:328186",
-      "provider_id": "fixture:67:33586:16:328191:328186",
-      "mlsz_id": null,
+      "provider_id": "mlsz:2186468",
+      "mlsz_id": "2186468",
       "fixture_key": "mlsz:67:33586:16:328191:328186",
       "home_club_id": "328191",
       "away_club_id": "328186",
@@ -3589,13 +3589,13 @@
       "administrative": false,
       "administrative_reason": null,
       "source": "MLSZ · NB I",
-      "source_url": "https://adatbank.mlsz.hu/league/67/0/33586/16.html",
+      "source_url": "https://adatbank.mlsz.hu/match/67/0/33586/16/2186468.html",
       "source_order": 92
     },
     {
       "id": "hungary:fixture:67:33586:16:328185:328189",
-      "provider_id": "fixture:67:33586:16:328185:328189",
-      "mlsz_id": null,
+      "provider_id": "mlsz:2186469",
+      "mlsz_id": "2186469",
       "fixture_key": "mlsz:67:33586:16:328185:328189",
       "home_club_id": "328185",
       "away_club_id": "328189",
@@ -3627,7 +3627,7 @@
       "administrative": false,
       "administrative_reason": null,
       "source": "MLSZ · NB I",
-      "source_url": "https://adatbank.mlsz.hu/league/67/0/33586/16.html",
+      "source_url": "https://adatbank.mlsz.hu/match/67/0/33586/16/2186469.html",
       "source_order": 93
     },
     {
