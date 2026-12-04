@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-04T18:43:26.267929+00:00",
+  "captured_at": "2026-12-04T19:54:02.393057+00:00",
   "sources": [
     {
       "league": "spain",
@@ -53,8 +53,8 @@
         "fixtures_available": true,
         "source": "Ekstraklasa oficial",
         "matches": 306,
-        "scheduled": 163,
-        "confirmed_upcoming": 28,
+        "scheduled": 162,
+        "confirmed_upcoming": 27,
         "missing_ht": 1,
         "warnings": []
       }
@@ -70,8 +70,8 @@
         "source": "Football-Data I1, ESPN y jornadas verificadas de BetExplorer",
         "rounds_source": "verified-season-snapshot",
         "matches": 380,
-        "scheduled": 250,
-        "confirmed_upcoming": 60,
+        "scheduled": 249,
+        "confirmed_upcoming": 59,
         "missing_ht": 0,
         "warnings": []
       }
@@ -12727,7 +12727,7 @@
       "round": 14,
       "scope": "first",
       "phase": "Serie A",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
@@ -27908,11 +27908,11 @@
       "round": 17,
       "scope": "all",
       "phase": "Ekstraklasa",
-      "status": "live",
-      "ht_home": null,
-      "ht_away": null,
-      "ft_home": null,
-      "ft_away": null,
+      "status": "finished",
+      "ht_home": 2,
+      "ht_away": 1,
+      "ft_home": 2,
+      "ft_away": 3,
       "corners": null,
       "yellow": null,
       "red": null,
@@ -27924,7 +27924,8 @@
       "administrative_reason": null,
       "source": "Ekstraklasa · sitio oficial",
       "source_url": "https://ekstraklasa.org/mecz/131e25e0-003b-49fa-892e-0b2d2f467ba3/wieczysta-krakow-korona-kielce/przeglad/",
-      "source_order": 145
+      "source_order": 145,
+      "ht_source": "Marcador de descanso publicado o registro completo de goles por periodo del centro oficial."
     },
     {
       "id": "poland:ek:1959619a-0515-478f-b500-f40b1154ca9b",
@@ -27943,7 +27944,7 @@
       "round": 17,
       "scope": "all",
       "phase": "Ekstraklasa",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
