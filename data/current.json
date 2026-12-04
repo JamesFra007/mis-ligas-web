@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-04T19:54:02.393057+00:00",
+  "captured_at": "2026-12-04T21:06:23.099610+00:00",
   "sources": [
     {
       "league": "spain",
@@ -9,8 +9,8 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 239,
-        "confirmed_upcoming": 31,
+        "scheduled": 238,
+        "confirmed_upcoming": 30,
         "warnings": []
       }
     },
@@ -87,8 +87,8 @@
         "source": "ESPN · Primera División de Paraguay",
         "matches": 264,
         "rounds_verified": 264,
-        "scheduled": 4,
-        "confirmed_upcoming": 4,
+        "scheduled": 3,
+        "confirmed_upcoming": 3,
         "missing_ht": 0,
         "corners_missing": 0,
         "warnings": []
@@ -38829,7 +38829,7 @@
       "round": 15,
       "scope": "first",
       "phase": "LaLiga",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
@@ -73240,7 +73240,7 @@
       "round": 22,
       "scope": "Clausura",
       "phase": "Fase regular",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
