@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-04T07:51:57.433132+00:00",
+  "captured_at": "2026-12-04T09:30:51.746610+00:00",
   "sources": [
     {
       "league": "spain",
@@ -10,7 +10,7 @@
       "coverage": {
         "fixtures_available": true,
         "scheduled": 239,
-        "confirmed_upcoming": 30,
+        "confirmed_upcoming": 31,
         "warnings": []
       }
     },
@@ -39379,10 +39379,10 @@
       "season": "2026-27",
       "season_label": "2026/27",
       "date": "2026-12-20",
-      "time": null,
-      "kickoff": null,
-      "time_confirmed": false,
-      "date_confirmed": false,
+      "time": "12:30",
+      "kickoff": "2026-12-20T17:30:00+00:00",
+      "time_confirmed": true,
+      "date_confirmed": true,
       "home": "Getafe",
       "away": "Levante",
       "round": 17,
