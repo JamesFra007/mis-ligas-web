@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-05T17:31:25.592381+00:00",
+  "captured_at": "2026-12-05T18:30:26.543930+00:00",
   "sources": [
     {
       "league": "spain",
@@ -9,8 +9,8 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 236,
-        "confirmed_upcoming": 38,
+        "scheduled": 235,
+        "confirmed_upcoming": 37,
         "warnings": []
       }
     },
@@ -35,8 +35,8 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 107,
-        "confirmed_upcoming": 16,
+        "scheduled": 106,
+        "confirmed_upcoming": 15,
         "warnings": [],
         "source": "MLSZ",
         "matches": 198,
@@ -3574,11 +3574,11 @@
       "round": 16,
       "scope": "all",
       "phase": "NB I",
-      "status": "scheduled",
-      "ht_home": null,
-      "ht_away": null,
-      "ft_home": null,
-      "ft_away": null,
+      "status": "finished",
+      "ht_home": 0,
+      "ht_away": 1,
+      "ft_home": 2,
+      "ft_away": 1,
       "corners": null,
       "yellow": null,
       "red": null,
@@ -3632,8 +3632,8 @@
     },
     {
       "id": "hungary:fixture:67:33586:16:328188:328183",
-      "provider_id": "fixture:67:33586:16:328188:328183",
-      "mlsz_id": null,
+      "provider_id": "mlsz:2186472",
+      "mlsz_id": "2186472",
       "fixture_key": "mlsz:67:33586:16:328188:328183",
       "home_club_id": "328188",
       "away_club_id": "328183",
@@ -3665,13 +3665,13 @@
       "administrative": false,
       "administrative_reason": null,
       "source": "MLSZ · NB I",
-      "source_url": "https://adatbank.mlsz.hu/league/67/0/33586/16.html",
+      "source_url": "https://adatbank.mlsz.hu/match/67/0/33586/16/2186472.html",
       "source_order": 94
     },
     {
       "id": "hungary:fixture:67:33586:16:328184:328181",
-      "provider_id": "fixture:67:33586:16:328184:328181",
-      "mlsz_id": null,
+      "provider_id": "mlsz:2186467",
+      "mlsz_id": "2186467",
       "fixture_key": "mlsz:67:33586:16:328184:328181",
       "home_club_id": "328184",
       "away_club_id": "328181",
@@ -3703,13 +3703,13 @@
       "administrative": false,
       "administrative_reason": null,
       "source": "MLSZ · NB I",
-      "source_url": "https://adatbank.mlsz.hu/league/67/0/33586/16.html",
+      "source_url": "https://adatbank.mlsz.hu/match/67/0/33586/16/2186467.html",
       "source_order": 95
     },
     {
       "id": "hungary:fixture:67:33586:16:328182:328180",
-      "provider_id": "fixture:67:33586:16:328182:328180",
-      "mlsz_id": null,
+      "provider_id": "mlsz:2186471",
+      "mlsz_id": "2186471",
       "fixture_key": "mlsz:67:33586:16:328182:328180",
       "home_club_id": "328182",
       "away_club_id": "328180",
@@ -3741,7 +3741,7 @@
       "administrative": false,
       "administrative_reason": null,
       "source": "MLSZ · NB I",
-      "source_url": "https://adatbank.mlsz.hu/league/67/0/33586/16.html",
+      "source_url": "https://adatbank.mlsz.hu/match/67/0/33586/16/2186471.html",
       "source_order": 96
     },
     {
@@ -28016,11 +28016,11 @@
       "round": 17,
       "scope": "all",
       "phase": "Ekstraklasa",
-      "status": "live",
-      "ht_home": null,
-      "ht_away": null,
-      "ft_home": null,
-      "ft_away": null,
+      "status": "finished",
+      "ht_home": 1,
+      "ht_away": 1,
+      "ft_home": 2,
+      "ft_away": 2,
       "corners": null,
       "yellow": null,
       "red": null,
@@ -28032,7 +28032,8 @@
       "administrative_reason": null,
       "source": "Ekstraklasa · sitio oficial",
       "source_url": "https://ekstraklasa.org/mecz/fa82f1b4-ebf6-4d81-93f1-3626a39ffc2f/motor-lublin-lech-poznan/przeglad/",
-      "source_order": 148
+      "source_order": 148,
+      "ht_source": "Marcador de descanso publicado o registro completo de goles por periodo del centro oficial."
     },
     {
       "id": "poland:ek:3b9fd34c-5174-458c-8f1c-c5ac60700181",
@@ -38516,7 +38517,7 @@
       "round": 15,
       "scope": "first",
       "phase": "LaLiga",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
