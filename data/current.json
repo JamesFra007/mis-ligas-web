@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-05T19:40:45.060535+00:00",
+  "captured_at": "2026-12-05T20:33:03.284977+00:00",
   "sources": [
     {
       "league": "spain",
@@ -9,8 +9,8 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 235,
-        "confirmed_upcoming": 37,
+        "scheduled": 234,
+        "confirmed_upcoming": 36,
         "warnings": []
       }
     },
@@ -70,8 +70,8 @@
         "source": "Football-Data I1, ESPN y jornadas verificadas de BetExplorer",
         "rounds_source": "verified-season-snapshot",
         "matches": 380,
-        "scheduled": 247,
-        "confirmed_upcoming": 57,
+        "scheduled": 246,
+        "confirmed_upcoming": 56,
         "missing_ht": 0,
         "warnings": []
       }
@@ -12847,7 +12847,7 @@
       "round": 14,
       "scope": "first",
       "phase": "Serie A",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
@@ -38727,7 +38727,7 @@
       "round": 15,
       "scope": "first",
       "phase": "LaLiga",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
