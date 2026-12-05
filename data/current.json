@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-05T12:05:41.743290+00:00",
+  "captured_at": "2026-12-05T13:23:17.789194+00:00",
   "sources": [
     {
       "league": "spain",
@@ -9,8 +9,8 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 238,
-        "confirmed_upcoming": 40,
+        "scheduled": 237,
+        "confirmed_upcoming": 39,
         "warnings": []
       }
     },
@@ -38620,7 +38620,7 @@
       "round": 15,
       "scope": "first",
       "phase": "LaLiga",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
