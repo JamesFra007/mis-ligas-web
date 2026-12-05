@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-05T13:23:17.789194+00:00",
+  "captured_at": "2026-12-05T14:31:10.531120+00:00",
   "sources": [
     {
       "league": "spain",
@@ -36,7 +36,7 @@
       "coverage": {
         "fixtures_available": true,
         "scheduled": 108,
-        "confirmed_upcoming": 18,
+        "confirmed_upcoming": 17,
         "warnings": [],
         "source": "MLSZ",
         "matches": 198,
@@ -53,8 +53,8 @@
         "fixtures_available": true,
         "source": "Ekstraklasa oficial",
         "matches": 306,
-        "scheduled": 162,
-        "confirmed_upcoming": 27,
+        "scheduled": 161,
+        "confirmed_upcoming": 26,
         "missing_ht": 1,
         "warnings": []
       }
@@ -70,8 +70,8 @@
         "source": "Football-Data I1, ESPN y jornadas verificadas de BetExplorer",
         "rounds_source": "verified-season-snapshot",
         "matches": 380,
-        "scheduled": 249,
-        "confirmed_upcoming": 59,
+        "scheduled": 248,
+        "confirmed_upcoming": 58,
         "missing_ht": 0,
         "warnings": []
       }
@@ -12767,7 +12767,7 @@
       "round": 14,
       "scope": "first",
       "phase": "Serie A",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
@@ -27980,7 +27980,7 @@
       "round": 17,
       "scope": "all",
       "phase": "Ekstraklasa",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
