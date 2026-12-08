@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-08T03:39:28.801171+00:00",
+  "captured_at": "2026-12-08T14:57:50.727907+00:00",
   "sources": [
     {
       "league": "spain",
@@ -37,7 +37,17 @@
         "fixtures_available": true,
         "scheduled": 102,
         "confirmed_upcoming": 12,
-        "warnings": [],
+        "warnings": [
+          "HT pendiente del partido 2186443: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan.",
+          "HT pendiente del partido 2186445: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan.",
+          "HT pendiente del partido 2186438: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan.",
+          "HT pendiente del partido 2186437: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan.",
+          "HT pendiente del partido 2186440: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan.",
+          "HT pendiente del partido 2186442: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan.",
+          "HT pendiente del partido 2186439: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan.",
+          "HT pendiente del partido 2186434: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan.",
+          "HT pendiente del partido 2186436: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan."
+        ],
         "source": "MLSZ",
         "matches": 198,
         "missing_ht": 0
