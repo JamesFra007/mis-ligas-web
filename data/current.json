@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-08T14:57:50.727907+00:00",
+  "captured_at": "2026-12-09T01:20:01.202647+00:00",
   "sources": [
     {
       "league": "spain",
@@ -22,8 +22,8 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 4,
-        "confirmed_upcoming": 4,
+        "scheduled": 2,
+        "confirmed_upcoming": 2,
         "warnings": []
       }
     },
@@ -37,17 +37,7 @@
         "fixtures_available": true,
         "scheduled": 102,
         "confirmed_upcoming": 12,
-        "warnings": [
-          "HT pendiente del partido 2186443: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan.",
-          "HT pendiente del partido 2186445: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan.",
-          "HT pendiente del partido 2186438: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan.",
-          "HT pendiente del partido 2186437: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan.",
-          "HT pendiente del partido 2186440: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan.",
-          "HT pendiente del partido 2186442: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan.",
-          "HT pendiente del partido 2186439: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan.",
-          "HT pendiente del partido 2186434: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan.",
-          "HT pendiente del partido 2186436: No fue posible conectar con la fuente de resultados. Inténtalo de nuevo; los datos guardados se conservan."
-        ],
+        "warnings": [],
         "source": "MLSZ",
         "matches": 198,
         "missing_ht": 0
@@ -60932,7 +60922,7 @@
       "round": null,
       "scope": "Temporada",
       "phase": "Liga BetPlay",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
@@ -60965,7 +60955,7 @@
       "round": null,
       "scope": "Temporada",
       "phase": "Liga BetPlay",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
