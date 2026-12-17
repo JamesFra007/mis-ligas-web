@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-17T16:38:55.439786+00:00",
+  "captured_at": "2026-12-17T20:49:58.750217+00:00",
   "sources": [
     {
       "league": "spain",
@@ -53,8 +53,8 @@
         "fixtures_available": true,
         "source": "Ekstraklasa oficial",
         "matches": 306,
-        "scheduled": 145,
-        "confirmed_upcoming": 10,
+        "scheduled": 144,
+        "confirmed_upcoming": 9,
         "missing_ht": 3,
         "warnings": []
       }
@@ -23986,7 +23986,7 @@
       "round": 4,
       "scope": "all",
       "phase": "Ekstraklasa",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
