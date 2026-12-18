@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-17T20:49:58.750217+00:00",
+  "captured_at": "2026-12-18T00:39:30.162969+00:00",
   "sources": [
     {
       "league": "spain",
@@ -23986,11 +23986,11 @@
       "round": 4,
       "scope": "all",
       "phase": "Ekstraklasa",
-      "status": "live",
-      "ht_home": null,
-      "ht_away": null,
-      "ft_home": null,
-      "ft_away": null,
+      "status": "finished",
+      "ht_home": 0,
+      "ht_away": 1,
+      "ft_home": 1,
+      "ft_away": 1,
       "corners": null,
       "yellow": null,
       "red": null,
@@ -24002,7 +24002,8 @@
       "administrative_reason": null,
       "source": "Ekstraklasa · sitio oficial",
       "source_url": "https://ekstraklasa.org/mecz/26ddf991-db47-4d2e-b5e2-9bad5e29d4b5/wisla-plock-lech-poznan/przeglad/",
-      "source_order": 36
+      "source_order": 36,
+      "ht_source": "Marcador de descanso publicado o registro completo de goles por periodo del centro oficial."
     },
     {
       "id": "poland:ek:70eb334c-11a9-4cb5-8879-f388d34fa4d2",
