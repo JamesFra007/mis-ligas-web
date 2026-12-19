@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-19T07:00:56.128728+00:00",
+  "captured_at": "2026-12-19T13:17:17.362111+00:00",
   "sources": [
     {
       "league": "spain",
@@ -9,8 +9,8 @@
       "stale": false,
       "coverage": {
         "fixtures_available": true,
-        "scheduled": 218,
-        "confirmed_upcoming": 30,
+        "scheduled": 217,
+        "confirmed_upcoming": 29,
         "warnings": []
       }
     },
@@ -36,7 +36,7 @@
       "coverage": {
         "fixtures_available": true,
         "scheduled": 96,
-        "confirmed_upcoming": 6,
+        "confirmed_upcoming": 5,
         "warnings": [],
         "source": "MLSZ",
         "matches": 198,
@@ -39301,7 +39301,7 @@
       "round": 17,
       "scope": "first",
       "phase": "LaLiga",
-      "status": "scheduled",
+      "status": "live",
       "ht_home": null,
       "ht_away": null,
       "ft_home": null,
